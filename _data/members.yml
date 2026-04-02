@@ -1,0 +1,128 @@
+- name: Alex Warstadt
+  role: Principal Investigator
+  image: alex_pic.jpg
+  website: https://alexwarstadt.github.io/
+  description: >
+    Assistant Professor at HDSI and Linguistics, UC San Diego.
+  research_interests:
+  category: faculty
+
+- name: Aditya Yadavalli
+  role: PhD Student
+  image: aditya_pic.jpeg
+  website: https://adityayadavalli1.github.io/
+  description: >
+    Data Science.
+  research_interests: spoken language models, information theory
+  category: graduate
+
+- name: Hongao Zhu
+  role: PhD Student
+  image: hongao_pic.jpg
+  website: https://hongao0611.github.io/
+  description: >
+    Linguistics.
+  research_interests: language acquisition, cognitive modeling
+  category: graduate
+
+- name: Yupei Wang
+  role: PhD Student
+  image: yupei_profile_0315.jpg
+  website:
+  description: >
+    Data Science.
+  research_interests: interpretability
+  category: graduate
+
+- name: Shivam Singh
+  role: Masters Student
+  image: shivam_pic.jpeg
+  website: https://aboutshivam.com/
+  description: >
+    ECE.
+  research_interests: automatic speech recognition
+  category: masters
+
+- name: Ellie Kuznetsova
+  role: Masters Student
+  image: ellie_pic.jpeg
+  website: 
+  description: >
+    Computational Social Science.
+  research_interests: multilinguality, code-switching
+  category: masters
+
+- name: Thomas Morton
+  role: PhD Student
+  image: thomas_pic.jpg
+  website:
+  description: >
+    Psychology.
+  research_interests: evaluation, psycholinguistics
+  category: affiliates
+
+- name: Penny Pan
+  role: PhD Student
+  image: penny_pic.jpg
+  website: https://pennydy.github.io/
+  description: >
+    Linguistics.
+  research_interests: pragmatics, psycholinguistics
+  category: affiliates
+
+- name: Mark Simmons
+  role: PhD Student
+  image: mark_pic2.png
+  website: https://markjosims.github.io/
+  description: >
+    Linguistics.
+  research_interests: speech processing, endangered languages
+  category: affiliates
+
+- name: TQ Zhang
+  role: Undergraduate Student
+  image: tq_pic.jpg
+  website:
+  description: >
+    Data Science.
+  research_interests: cognitive modeling, information theory
+  category: undergraduate
+
+- name: Nolan Chai
+  role: Undergraduate Student
+  image: nolan_pic.jpeg
+  website:
+  description: >
+    CS, Math, and Linguistics.
+  research_interests: cognitive modeling, information theory
+  category: undergraduate
+
+- name: Tiago Pimentel
+  role: Postdoc at ETH Zurich
+  image: tiago_pic.jpeg
+  website: https://tpimentelms.github.io/
+  description:
+  category: collaborators
+
+- name: Ethan Wilcox
+  role: Assistant Professor at Georgetown University
+  image: ethan_pic.png
+  website: https://wilcoxeg.github.io/
+  description:
+  category: collaborators
+
+- name: Tamar Regev
+  role: Postdoc at MIT
+  image: tamar_pic.jpg
+  website: https://www.tamarz.website/
+  description:
+  research_interests:
+  category: collaborators
+
+- name: Catherine Arnett
+  role: Researcher at EleutherAI.
+  image: catherine_pic.jpeg
+  website: https://catherinearnett.github.io/
+  description: 
+  research_interests:
+  category: collaborators
