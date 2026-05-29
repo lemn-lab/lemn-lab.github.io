@@ -239,6 +239,7 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _posts/2020-09-28-twitter.md
   - purgecss.config.js
   - README.md
   - readme_preview/
