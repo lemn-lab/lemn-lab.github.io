@@ -309,8 +309,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Warstadt]
-  first_name: [Alex]
+  last_name: []
+  first_name: []
 
   style: apa
   locale: en
