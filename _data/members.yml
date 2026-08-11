@@ -46,7 +46,7 @@
 - name: Ellie Kuznetsova
   role: Masters Student
   image: ellie_pic.jpeg
-  website: 
+  website: https://elliekuznetsova.github.io/
   description: >
     Computational Social Science.
   research_interests: multilinguality, code-switching
