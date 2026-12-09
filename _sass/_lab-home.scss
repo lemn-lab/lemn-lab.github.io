@@ -1,0 +1,76 @@
+.lab-home {
+  padding-bottom: 2rem;
+
+  &__hero {
+    padding: clamp(2rem, 7vw, 4.5rem) clamp(1.25rem, 6vw, 4rem);
+    border: 1px solid #e8dc9b;
+    border-radius: 0.375rem;
+    background: #fff8d9;
+    color: #181a11;
+
+    p {
+      margin: 0.85rem 0 0;
+      color: #35382b;
+      font-size: clamp(1rem, 2.4vw, 1.25rem);
+    }
+  }
+
+  &__wordmark {
+    margin: 0;
+    color: inherit;
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 8vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 1.1;
+
+    span {
+      color: inherit;
+    }
+  }
+
+  &__lemon {
+    display: inline-block;
+    margin-inline: 0.08em;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    font-size: 0.74em;
+    letter-spacing: normal;
+    vertical-align: 0.08em;
+    filter: drop-shadow(0 1px 1px rgba(67, 47, 0, 0.55));
+  }
+
+  &__section {
+    max-width: 44rem;
+    margin: 2rem auto 0;
+    line-height: 1.65;
+
+    h2 {
+      margin-bottom: 0.75rem;
+      font-family: Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+    }
+
+    & + & {
+      border-top: 1px solid var(--global-divider-color);
+      padding-top: 1.5rem;
+    }
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+    }
+
+    .news th {
+      white-space: nowrap;
+      padding-right: 0.85rem;
+    }
+  }
+
+  &__publications,
+  &__people {
+    display: inline-block;
+    margin-inline-end: 1rem;
+    font-weight: 700;
+  }
+}

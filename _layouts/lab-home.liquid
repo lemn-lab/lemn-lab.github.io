@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<div class="lab-home">
+  <header class="lab-home__hero">
+    <h1 class="lab-home__wordmark">
+      <span class="sr-only">{{ page.title }}</span>
+      <span aria-hidden="true">LeM<span class="lab-home__lemon">🍋</span>N Lab</span>
+    </h1>
+    <p>{{ page.subtitle }}</p>
+  </header>
+
+  <section class="lab-home__section" aria-labelledby="research-heading">
+    <h2 id="research-heading">Research</h2>
+    {{ content }}
+    <a class="lab-home__publications" href="{{ '/publications/' | relative_url }}">Browse publications <span aria-hidden="true">→</span></a>
+    <a class="lab-home__people" href="{{ '/people/' | relative_url }}">People <span aria-hidden="true">→</span></a>
+  </section>
+
+  {% if site.announcements.enabled and site.news != blank %}
+    <section class="lab-home__section" aria-labelledby="news-heading">
+      <h2 id="news-heading">Latest news</h2>
+      {% include news.liquid limit=true %}
+    </section>
+  {% endif %}
+</div>

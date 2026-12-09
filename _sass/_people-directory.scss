@@ -1,0 +1,93 @@
+.people-directory {
+  --portrait-size: 104px;
+  padding-bottom: 2rem;
+
+  @media (min-width: 768px) {
+    --portrait-size: 120px;
+  }
+
+  &__group + &__group {
+    margin-top: 2.5rem;
+  }
+
+  &__group h2 {
+    margin: 0 0 0.5rem;
+    padding: 0 0 0.6rem 0;
+    border-bottom: 2px solid #b78b29;
+    font-family: Georgia, serif;
+    font-size: clamp(1.28rem, 3vw, 1.55rem);
+    font-weight: 700;
+  }
+
+  &__members {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__member {
+    display: grid;
+    grid-template-columns: var(--portrait-size) minmax(0, 1fr);
+    align-items: start;
+    gap: 1rem;
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &:only-child {
+      grid-column: 1 / -1;
+    }
+
+    figure {
+      margin: 0;
+    }
+  }
+
+  &__portrait {
+    display: block;
+    width: var(--portrait-size);
+    height: var(--portrait-size);
+    border-radius: 0.375rem;
+    object-fit: cover;
+    object-position: center 35%;
+  }
+
+  &__details {
+    grid-column: 2;
+
+    h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1.125rem;
+      font-weight: 700;
+      line-height: 1.25;
+
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-decoration-color: var(--global-theme-color);
+        text-underline-offset: 0.18em;
+      }
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .people-directory__role {
+      font-weight: 500;
+    }
+
+    .people-directory__interests {
+      margin-top: 0.35rem;
+      font-size: 0.875rem;
+    }
+  }
+}
